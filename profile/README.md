@@ -1,16 +1,9 @@
 # RailRuntime
 
-**Open infrastructure for connected rail systems.**
+*Real trains. Living worlds.*
 
-RailRuntime is an early-stage open-source initiative exploring modular railroad software, hardware integration, communications and simulation.
+RailRuntime is a local-first model railroad project. Our first goal is to let you create a railroad and keep a roster of locomotives and cars in a browser on your home network. Later, a local application could turn a power plant’s demand for coal into a switching assignment for real hopper cars.
 
-## Project status
+The first application is still in planning. Future wireless throttles should work independently of the server. Hardware, firmware and operating procedures remain experimental. The first reference layout uses O-scale three-rail track. We welcome ideas for other scales and equipment.
 
-Foundation and architecture planning. No production or safety-critical readiness is claimed.
-
-## Projects
-
-- [Architecture](https://github.com/RailRuntime/architecture): design proposals and roadmap.
-- [Branding](https://github.com/RailRuntime/branding): visual identity and assets.
-
-Contributions and technical discussions are welcome as the project takes shape.
+Explore the [roadmap](https://github.com/railruntime/architecture/blob/main/ROADMAP.md), review the [system design](https://github.com/railruntime/architecture/blob/main/SYSTEM_CONTEXT.md) or [contribute](https://github.com/railruntime/.github/blob/main/CONTRIBUTING.md). Open-source licensing is pending founder approval.
